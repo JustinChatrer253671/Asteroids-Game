@@ -1,0 +1,68 @@
+# Asteroids Game (Python Arcade)
+# Justin Chatrer, 253671
+
+## About
+This is a simple **Asteroids-style game** made in **Python** using the **Arcade** library.  
+It was created for my Block A Arcade Project Challenge (**Tier A**) to show:
+- A working Asteroids clone  
+- Score and timer  
+- Highscore list for all players  
+- Restart and name entry when you lose  
+
+---
+
+##  Features
+- Move the ship with **WASD**
+- Shoot with **Spacebar**
+- Restart with **R**
+- Enter your **name** when you die to save your score
+- Shows the **Top 5** player scores
+- Asteroids respawn after being destroyed
+
+---
+
+##  Controls
+
+| Key | Action |
+|-----|---------|
+| **W** | Move Up |
+| **A** | Move Left |
+| **S** | Move Down |
+| **D** | Move Right |
+| **Space** | Shoot |
+| **R** | Restart after dying |
+| **Enter** | Submit your name |
+| **Backspace** | Delete a letter |
+
+---
+
+##  How It Works
+The game uses **Arcade Sprites** for the player, asteroids, and bullets.  
+When a bullet hits an asteroid, you get points.  
+If you hit an asteroid, you lose and can type your name to save your score.  
+All scores are saved in a file called `highscores.txt` so they stay even after you close the game.
+
+---
+
+##  Requirements
+- Python 3.11 or newer  
+- Install Arcade:
+  pip install arcade
+
+
+## Sources
+
+Arcade Library Example – Asteroid Smasher
+https://api.arcade.academy/en/latest/examples/asteroid_smasher.html
+
+Used for learning how to use sprites and collisions in Arcade.
+
+Real Python – Build an Asteroids Game With Python and Pygame
+https://realpython.com/asteroids-game-python/
+
+Helped me understand the basic Asteroids gameplay and scoring ideas.
+
+Filtoid (GitHub) – pygame-asteroids
+https://github.com/filtoid/pygame-asteroids
+
+Looked at this to see how other people handled scores and respawning.

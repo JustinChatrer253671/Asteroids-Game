@@ -1,0 +1,5 @@
+test, 30
+Player, 70
+t, 0
+Player, 30
+re, 50
